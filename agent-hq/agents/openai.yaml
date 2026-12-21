@@ -1,0 +1,4 @@
+interface:
+  display_name: "AgentHQ｜我的 AI 部門"
+  short_description: "從日常工作開始，透過訪談建立單一 AI 部門，由主管統籌交付、審查與回報"
+  default_prompt: "請用 $agent-hq 幫我建立一個 AI 部門，先問我最想交給團隊的工作。"
